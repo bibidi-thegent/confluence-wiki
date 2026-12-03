@@ -4,7 +4,7 @@ The player wiki of the Confluence Minecraft server: how to join, the Player Guid
 world, professions), every command a player can use, the leaderboards and every update note.
 
 - **Read it:** https://bibidi-thegent.github.io/confluence-wiki/
-- **Build:** 0575587 · 2026-12-02 (project commit `0575587`, published 2026-12-02). The same stamp shows in every page's footer.
+- **Build:** 7765b8c · 2026-12-03 (project commit `7765b8c`, published 2026-12-03). The same stamp shows in every page's footer.
 
 ## These files are generated
 
